@@ -16,7 +16,7 @@ Your Project Description goes here.
   <tr>
     <td align="center" valign="center"><img src   "><br />GONU RESHMA REDDY(<a href="mailto:student pace email id"> rg95745n@pace.edu)</a>)</td>
     <td align="center" valign="center"><img src="Link to your teammate photo on github" width="250"><br />ANUSHA NUNNA(<a href="mailto:student pace email id">an21822n@pace.edu</a>)</td>
-    <td align="center" valign="center"><img src="Link to your teammate photo on github" width="250"><br />VAMSHI KRISHNA AAVULA(<a href="mailto:student pace email id">va40414n@pace.edu</a>)</td>
+    <td align="center" valign="center"><img src="https://github.com/Vamshiaavula/Project-CS-691/commit/32403ffccce5231ac1cd823ab87d58670778a5c0" width="250"><br />VAMSHI KRISHNA AAVULA(<a href="mailto:student pace email id">va40414n@pace.edu</a>)</td>
   </tr>
   <tr>
     <td align="center" valign="center"><img src="Link to your teammate photo on github" width="250"><br />ALEKHYABODDU(<a href="mailto:student pace email "> ab81963n@pace.edu</a>)</td>
