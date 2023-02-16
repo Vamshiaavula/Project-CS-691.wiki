@@ -22,7 +22,7 @@ Identifying Coronavirus early may assist in conceiving a fitting treatment with 
   </tr>
   <tr>
     <td align="center" valign="center"><img src="Link to your teammate photo on github" width="250"><br />ALEKHYABODDU(<a href="mailto:student pace email "> ab81963n@pace.edu</a>)</td>
-    <td align="center" valign="center"><img src="![HANITH](https://user-images.githubusercontent.com/124304110/219240391-8c530fce-ff12-4b6d-8615-b5908e3b18c1.jpeg)" width="250"> <br />HANITH(<a href="mailto:student pace email id">student pace email id</a>)</td>
+    <td align="center" valign="center"><img src="![HANITH](https://user-images.githubusercontent.com/124304110/219240391-8c530fce-ff12-4b6d-8615-b5908e3b18c1.jpeg)" width="250"> <br />HANITH(<a href="mailto:student pace email id">ha71689n@pace.edu</a>)</td>
     <td align="center" valign="center"><img src="Link to your teammate photo on github" width="250"><br />VENKATESH KANIGANTI(<a href="mailto:student pace email id">vk91272n@pace.edu</a>)</td> 
   </tr>
 </table>
